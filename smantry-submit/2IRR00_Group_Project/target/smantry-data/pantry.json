@@ -1,0 +1,16 @@
+[
+  {
+    "id": "0cd255cc",
+    "name": "razzan",
+    "quantity": 1.0,
+    "unit": "piece",
+    "expirationDate": "2026-05-27"
+  },
+  {
+    "id": "0c5fa1f3",
+    "name": "Eggs",
+    "quantity": 3.0,
+    "unit": "pieces",
+    "expirationDate": "2026-05-26"
+  }
+]

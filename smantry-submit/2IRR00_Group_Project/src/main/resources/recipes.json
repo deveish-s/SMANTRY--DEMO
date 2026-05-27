@@ -1,0 +1,294 @@
+[
+  {
+    "id": "R001", "name": "Classic Omelette", "category": "Breakfast", "prepTimeMinutes": 10,
+    "instructions": "1. Crack eggs into a bowl and whisk with salt and pepper.\n2. Melt butter in a non-stick pan over medium heat.\n3. Pour in eggs and let set slightly, then push edges inward.\n4. Add cheese on one half, fold and serve.",
+    "ingredients": [
+      {"name": "Eggs", "requiredQuantity": 3, "unit": "pieces"},
+      {"name": "Butter", "requiredQuantity": 10, "unit": "grams"},
+      {"name": "Cheese", "requiredQuantity": 30, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R002", "name": "Pancakes", "category": "Breakfast", "prepTimeMinutes": 20,
+    "instructions": "1. Mix flour, eggs, milk, and sugar into a smooth batter.\n2. Melt butter in a pan over medium heat.\n3. Pour ladles of batter, cook until bubbles form, then flip.\n4. Serve with syrup or fresh fruit.",
+    "ingredients": [
+      {"name": "Flour", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Eggs", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Milk", "requiredQuantity": 300, "unit": "ml"},
+      {"name": "Sugar", "requiredQuantity": 20, "unit": "grams"},
+      {"name": "Butter", "requiredQuantity": 15, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R003", "name": "Pasta Carbonara", "category": "Dinner", "prepTimeMinutes": 25,
+    "instructions": "1. Cook pasta in salted boiling water until al dente.\n2. Fry bacon until crispy.\n3. Whisk eggs with grated Parmesan.\n4. Drain pasta, remove pan from heat, mix in bacon, then egg mixture quickly.\n5. Season with black pepper and serve.",
+    "ingredients": [
+      {"name": "Pasta", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Eggs", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Bacon", "requiredQuantity": 100, "unit": "grams"},
+      {"name": "Parmesan", "requiredQuantity": 50, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R004", "name": "Scrambled Eggs on Toast", "category": "Breakfast", "prepTimeMinutes": 10,
+    "instructions": "1. Whisk eggs with a splash of milk, salt and pepper.\n2. Melt butter in a pan on low heat.\n3. Add eggs and stir slowly until just set.\n4. Serve on toasted bread.",
+    "ingredients": [
+      {"name": "Eggs", "requiredQuantity": 3, "unit": "pieces"},
+      {"name": "Milk", "requiredQuantity": 30, "unit": "ml"},
+      {"name": "Butter", "requiredQuantity": 10, "unit": "grams"},
+      {"name": "Bread", "requiredQuantity": 2, "unit": "slices"}
+    ]
+  },
+  {
+    "id": "R005", "name": "Banana Smoothie", "category": "Breakfast", "prepTimeMinutes": 5,
+    "instructions": "1. Peel and slice bananas.\n2. Add bananas, milk, and honey to blender.\n3. Blend until smooth.\n4. Serve immediately.",
+    "ingredients": [
+      {"name": "Banana", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Milk", "requiredQuantity": 200, "unit": "ml"},
+      {"name": "Honey", "requiredQuantity": 15, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R006", "name": "Garlic Butter Pasta", "category": "Dinner", "prepTimeMinutes": 20,
+    "instructions": "1. Cook pasta according to package instructions.\n2. In a pan, melt butter and saute minced garlic until fragrant.\n3. Toss in drained pasta, add parsley, salt and pepper.\n4. Top with Parmesan if available.",
+    "ingredients": [
+      {"name": "Pasta", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Butter", "requiredQuantity": 30, "unit": "grams"},
+      {"name": "Garlic", "requiredQuantity": 3, "unit": "cloves"}
+    ]
+  },
+  {
+    "id": "R007", "name": "Tomato Soup", "category": "Lunch", "prepTimeMinutes": 30,
+    "instructions": "1. Sauté diced onion in olive oil until soft.\n2. Add crushed tomatoes and vegetable stock.\n3. Simmer for 20 minutes.\n4. Blend until smooth, season with salt, pepper, and a pinch of sugar.",
+    "ingredients": [
+      {"name": "Tomatoes", "requiredQuantity": 400, "unit": "grams"},
+      {"name": "Onion", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Olive Oil", "requiredQuantity": 30, "unit": "ml"},
+      {"name": "Vegetable Stock", "requiredQuantity": 300, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R008", "name": "Fried Rice", "category": "Dinner", "prepTimeMinutes": 20,
+    "instructions": "1. Cook rice and let it cool (day-old rice works best).\n2. Scramble eggs in a wok, set aside.\n3. Stir-fry vegetables in oil, add cold rice and fry on high heat.\n4. Add soy sauce, mix in eggs, season and serve.",
+    "ingredients": [
+      {"name": "Rice", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Eggs", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Soy Sauce", "requiredQuantity": 30, "unit": "ml"},
+      {"name": "Onion", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Vegetable Oil", "requiredQuantity": 30, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R009", "name": "Cheese Quesadilla", "category": "Snack", "prepTimeMinutes": 10,
+    "instructions": "1. Sprinkle cheese on one half of a flour tortilla.\n2. Fold in half and press lightly.\n3. Cook in a dry pan over medium heat for 2 minutes each side until golden.\n4. Slice and serve with salsa or sour cream.",
+    "ingredients": [
+      {"name": "Flour Tortilla", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Cheese", "requiredQuantity": 80, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R010", "name": "Greek Yogurt Parfait", "category": "Breakfast", "prepTimeMinutes": 5,
+    "instructions": "1. Layer yogurt in a glass or bowl.\n2. Add granola on top.\n3. Finish with fresh or frozen berries.\n4. Drizzle with honey and serve immediately.",
+    "ingredients": [
+      {"name": "Greek Yogurt", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Granola", "requiredQuantity": 50, "unit": "grams"},
+      {"name": "Honey", "requiredQuantity": 10, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R011", "name": "Chicken Stir-Fry", "category": "Dinner", "prepTimeMinutes": 25,
+    "instructions": "1. Slice chicken breast into thin strips.\n2. Stir-fry with vegetables in hot oil.\n3. Add soy sauce, garlic, and a splash of sesame oil.\n4. Serve over rice or noodles.",
+    "ingredients": [
+      {"name": "Chicken Breast", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Bell Pepper", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Soy Sauce", "requiredQuantity": 30, "unit": "ml"},
+      {"name": "Garlic", "requiredQuantity": 2, "unit": "cloves"},
+      {"name": "Vegetable Oil", "requiredQuantity": 20, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R012", "name": "Vegetable Soup", "category": "Lunch", "prepTimeMinutes": 35,
+    "instructions": "1. Dice all vegetables and sauté in oil.\n2. Add stock and bring to boil.\n3. Simmer until vegetables are tender.\n4. Season and serve with bread.",
+    "ingredients": [
+      {"name": "Carrot", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Potato", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Onion", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Vegetable Stock", "requiredQuantity": 500, "unit": "ml"},
+      {"name": "Olive Oil", "requiredQuantity": 20, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R013", "name": "French Toast", "category": "Breakfast", "prepTimeMinutes": 15,
+    "instructions": "1. Whisk eggs with milk, cinnamon, and a pinch of sugar.\n2. Dip bread slices in the egg mixture.\n3. Fry in buttered pan until golden on both sides.\n4. Serve with maple syrup or powdered sugar.",
+    "ingredients": [
+      {"name": "Bread", "requiredQuantity": 4, "unit": "slices"},
+      {"name": "Eggs", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Milk", "requiredQuantity": 60, "unit": "ml"},
+      {"name": "Butter", "requiredQuantity": 20, "unit": "grams"},
+      {"name": "Sugar", "requiredQuantity": 10, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R014", "name": "Lentil Dal", "category": "Dinner", "prepTimeMinutes": 40,
+    "instructions": "1. Rinse lentils and boil until soft.\n2. Fry onion, garlic, and spices in oil.\n3. Add tomatoes and simmer.\n4. Mix in cooked lentils, adjust consistency with water, and serve with rice.",
+    "ingredients": [
+      {"name": "Lentils", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Onion", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Garlic", "requiredQuantity": 2, "unit": "cloves"},
+      {"name": "Tomatoes", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Olive Oil", "requiredQuantity": 20, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R015", "name": "Avocado Toast", "category": "Breakfast", "prepTimeMinutes": 8,
+    "instructions": "1. Toast bread until golden.\n2. Mash avocado with lemon juice, salt, and pepper.\n3. Spread on toast.\n4. Top with chili flakes or an egg if desired.",
+    "ingredients": [
+      {"name": "Bread", "requiredQuantity": 2, "unit": "slices"},
+      {"name": "Avocado", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Lemon", "requiredQuantity": 0.5, "unit": "pieces"}
+    ]
+  },
+  {
+    "id": "R016", "name": "Tuna Pasta Salad", "category": "Lunch", "prepTimeMinutes": 20,
+    "instructions": "1. Cook pasta and cool under cold water.\n2. Drain and flake tuna.\n3. Combine pasta, tuna, corn, and mayonnaise.\n4. Season and refrigerate before serving.",
+    "ingredients": [
+      {"name": "Pasta", "requiredQuantity": 150, "unit": "grams"},
+      {"name": "Tuna", "requiredQuantity": 150, "unit": "grams"},
+      {"name": "Mayonnaise", "requiredQuantity": 60, "unit": "grams"},
+      {"name": "Corn", "requiredQuantity": 100, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R017", "name": "Potato Wedges", "category": "Snack", "prepTimeMinutes": 40,
+    "instructions": "1. Preheat oven to 200°C.\n2. Cut potatoes into wedges and toss with oil, salt, and paprika.\n3. Spread on a baking tray.\n4. Bake for 30-35 minutes until crispy and golden.",
+    "ingredients": [
+      {"name": "Potato", "requiredQuantity": 3, "unit": "pieces"},
+      {"name": "Olive Oil", "requiredQuantity": 30, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R018", "name": "Chocolate Mug Cake", "category": "Dessert", "prepTimeMinutes": 5,
+    "instructions": "1. Mix flour, sugar, cocoa, egg, milk, and oil in a large mug.\n2. Microwave on high for 90 seconds.\n3. Let cool for 1 minute before eating.",
+    "ingredients": [
+      {"name": "Flour", "requiredQuantity": 40, "unit": "grams"},
+      {"name": "Sugar", "requiredQuantity": 40, "unit": "grams"},
+      {"name": "Cocoa Powder", "requiredQuantity": 20, "unit": "grams"},
+      {"name": "Eggs", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Milk", "requiredQuantity": 30, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R019", "name": "Caprese Salad", "category": "Lunch", "prepTimeMinutes": 10,
+    "instructions": "1. Slice tomatoes and fresh mozzarella.\n2. Arrange alternating slices on a plate.\n3. Tuck basil leaves between slices.\n4. Drizzle with olive oil and season with salt and pepper.",
+    "ingredients": [
+      {"name": "Tomatoes", "requiredQuantity": 3, "unit": "pieces"},
+      {"name": "Mozzarella", "requiredQuantity": 125, "unit": "grams"},
+      {"name": "Olive Oil", "requiredQuantity": 20, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R020", "name": "Peanut Butter Banana Toast", "category": "Snack", "prepTimeMinutes": 5,
+    "instructions": "1. Toast bread slices.\n2. Spread peanut butter generously.\n3. Slice banana and arrange on top.\n4. Drizzle with honey if desired.",
+    "ingredients": [
+      {"name": "Bread", "requiredQuantity": 2, "unit": "slices"},
+      {"name": "Peanut Butter", "requiredQuantity": 40, "unit": "grams"},
+      {"name": "Banana", "requiredQuantity": 1, "unit": "pieces"}
+    ]
+  },
+  {
+    "id": "R021", "name": "Baked Potato", "category": "Lunch", "prepTimeMinutes": 60,
+    "instructions": "1. Preheat oven to 200°C.\n2. Scrub potatoes, poke with a fork, and rub with oil and salt.\n3. Bake for 50-60 minutes until soft inside.\n4. Cut open and top with butter, sour cream, or cheese.",
+    "ingredients": [
+      {"name": "Potato", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Butter", "requiredQuantity": 20, "unit": "grams"},
+      {"name": "Cheese", "requiredQuantity": 40, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R022", "name": "Egg Fried Noodles", "category": "Dinner", "prepTimeMinutes": 15,
+    "instructions": "1. Cook noodles according to package, drain.\n2. Scramble eggs in a wok and push aside.\n3. Stir-fry noodles with soy sauce and garlic.\n4. Mix everything together and serve hot.",
+    "ingredients": [
+      {"name": "Noodles", "requiredQuantity": 150, "unit": "grams"},
+      {"name": "Eggs", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Soy Sauce", "requiredQuantity": 25, "unit": "ml"},
+      {"name": "Garlic", "requiredQuantity": 2, "unit": "cloves"}
+    ]
+  },
+  {
+    "id": "R023", "name": "Overnight Oats", "category": "Breakfast", "prepTimeMinutes": 5,
+    "instructions": "1. Combine oats, milk, and yogurt in a jar.\n2. Add honey and stir.\n3. Seal and refrigerate overnight.\n4. Top with fresh fruit in the morning.",
+    "ingredients": [
+      {"name": "Oats", "requiredQuantity": 80, "unit": "grams"},
+      {"name": "Milk", "requiredQuantity": 150, "unit": "ml"},
+      {"name": "Greek Yogurt", "requiredQuantity": 50, "unit": "grams"},
+      {"name": "Honey", "requiredQuantity": 15, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R024", "name": "Grilled Cheese Sandwich", "category": "Lunch", "prepTimeMinutes": 10,
+    "instructions": "1. Butter one side of each bread slice.\n2. Place cheese between unbuttered sides.\n3. Grill in a pan butter-side down until golden.\n4. Flip carefully and cook the other side.",
+    "ingredients": [
+      {"name": "Bread", "requiredQuantity": 2, "unit": "slices"},
+      {"name": "Cheese", "requiredQuantity": 60, "unit": "grams"},
+      {"name": "Butter", "requiredQuantity": 15, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R025", "name": "Shakshuka", "category": "Breakfast", "prepTimeMinutes": 25,
+    "instructions": "1. Sauté onion and garlic in olive oil.\n2. Add diced tomatoes and spices, simmer 10 minutes.\n3. Make small wells in the sauce and crack eggs in.\n4. Cover and cook until eggs are set. Serve with bread.",
+    "ingredients": [
+      {"name": "Eggs", "requiredQuantity": 4, "unit": "pieces"},
+      {"name": "Tomatoes", "requiredQuantity": 400, "unit": "grams"},
+      {"name": "Onion", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Garlic", "requiredQuantity": 2, "unit": "cloves"},
+      {"name": "Olive Oil", "requiredQuantity": 25, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R026", "name": "Rice Pudding", "category": "Dessert", "prepTimeMinutes": 35,
+    "instructions": "1. Combine rice, milk, and sugar in a saucepan.\n2. Simmer over low heat, stirring often, for 25-30 minutes.\n3. Add vanilla and cook until creamy.\n4. Serve warm or cold.",
+    "ingredients": [
+      {"name": "Rice", "requiredQuantity": 100, "unit": "grams"},
+      {"name": "Milk", "requiredQuantity": 500, "unit": "ml"},
+      {"name": "Sugar", "requiredQuantity": 50, "unit": "grams"}
+    ]
+  },
+  {
+    "id": "R027", "name": "Simple Tomato Pasta", "category": "Dinner", "prepTimeMinutes": 25,
+    "instructions": "1. Cook pasta in salted water.\n2. Sauté garlic in olive oil.\n3. Add crushed tomatoes and simmer 10 minutes.\n4. Toss with drained pasta and serve with cheese.",
+    "ingredients": [
+      {"name": "Pasta", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Tomatoes", "requiredQuantity": 400, "unit": "grams"},
+      {"name": "Garlic", "requiredQuantity": 2, "unit": "cloves"},
+      {"name": "Olive Oil", "requiredQuantity": 25, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R028", "name": "Cottage Cheese Bowl", "category": "Snack", "prepTimeMinutes": 3,
+    "instructions": "1. Spoon cottage cheese into a bowl.\n2. Slice banana or any fresh fruit on top.\n3. Drizzle with honey.\n4. Add a handful of nuts if available.",
+    "ingredients": [
+      {"name": "Cottage Cheese", "requiredQuantity": 200, "unit": "grams"},
+      {"name": "Banana", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Honey", "requiredQuantity": 10, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R029", "name": "Potato and Egg Hash", "category": "Breakfast", "prepTimeMinutes": 25,
+    "instructions": "1. Dice potatoes and fry in oil until golden and crispy.\n2. Add diced onion and cook until soft.\n3. Push to one side, crack in eggs and scramble.\n4. Mix together, season, and serve.",
+    "ingredients": [
+      {"name": "Potato", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Eggs", "requiredQuantity": 2, "unit": "pieces"},
+      {"name": "Onion", "requiredQuantity": 1, "unit": "pieces"},
+      {"name": "Vegetable Oil", "requiredQuantity": 20, "unit": "ml"}
+    ]
+  },
+  {
+    "id": "R030", "name": "Butter Cookies", "category": "Dessert", "prepTimeMinutes": 30,
+    "instructions": "1. Cream butter and sugar together until fluffy.\n2. Mix in flour to form a dough.\n3. Roll out, cut into shapes, and place on baking tray.\n4. Bake at 180°C for 12-15 minutes until lightly golden.",
+    "ingredients": [
+      {"name": "Butter", "requiredQuantity": 150, "unit": "grams"},
+      {"name": "Sugar", "requiredQuantity": 100, "unit": "grams"},
+      {"name": "Flour", "requiredQuantity": 250, "unit": "grams"}
+    ]
+  }
+]

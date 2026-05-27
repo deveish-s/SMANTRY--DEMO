@@ -1,0 +1,23 @@
+[
+  {
+    "id": "6d576cef",
+    "name": "Pasta",
+    "quantity": 200.0,
+    "unit": "grams",
+    "checked": false
+  },
+  {
+    "id": "58d61e60",
+    "name": "Bacon",
+    "quantity": 100.0,
+    "unit": "grams",
+    "checked": false
+  },
+  {
+    "id": "825cc240",
+    "name": "Parmesan",
+    "quantity": 50.0,
+    "unit": "grams",
+    "checked": false
+  }
+]
